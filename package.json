@@ -157,7 +157,7 @@
         "file-type": "^16.5.4",
         "geoip-lite": "^1.4.6",
         "gh-pages": "^4.0.0",
-        "glob": "^7.2.3",
+        "glob": "^14.0.0",
         "gm": "^1.23.1",
         "got": "^11.8.5",
         "handlebars-helpers": "^0.9.8",
